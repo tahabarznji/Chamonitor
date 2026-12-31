@@ -1,0 +1,29 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.chamonitor" path="/org/gnome/shell/extensions/chamonitor/">
+    <key name="connector" type="s"><default>''</default></key>
+    <key name="follow-laptop" type="b"><default>false</default></key>
+    <key name="schedule" type="b"><default>false</default></key>
+    <key name="location" type="(dd)"><default>(0.0, 0.0)</default></key>
+    <key name="use-location" type="b"><default>false</default></key>
+    <key name="profiles" type="a(ssiiiii)">
+      <summary>ID, name, brightness, warmth, contrast, volume and input. Use -1 to leave a control alone.</summary>
+      <default>[('coding','Coding',60,0,50,-1,-1), ('movie','Movie',80,0,60,60,-1), ('night','Night',15,60,45,20,-1)]</default>
+    </key>
+    <key name="rules" type="a(iss)">
+      <summary>Minutes after midnight, optional sun event and profile ID</summary>
+      <default>[(480,'','coding'), (1260,'','night')]</default>
+    </key>
+    <key name="apps" type="a(ss)">
+      <summary>Desktop file ID and profile ID</summary>
+      <default>[]</default>
+    </key>
+    <key name="chamonitor-1" type="as"><default>['&lt;Control&gt;&lt;Alt&gt;&lt;Super&gt;1']</default></key>
+    <key name="chamonitor-2" type="as"><default>['&lt;Control&gt;&lt;Alt&gt;&lt;Super&gt;2']</default></key>
+    <key name="chamonitor-3" type="as"><default>['&lt;Control&gt;&lt;Alt&gt;&lt;Super&gt;3']</default></key>
+    <key name="chamonitor-4" type="as"><default>['&lt;Control&gt;&lt;Alt&gt;&lt;Super&gt;4']</default></key>
+    <key name="chamonitor-5" type="as"><default>['&lt;Control&gt;&lt;Alt&gt;&lt;Super&gt;5']</default></key>
+    <key name="chamonitor-6" type="as"><default>['&lt;Control&gt;&lt;Alt&gt;&lt;Super&gt;6']</default></key>
+    <key name="chamonitor-up" type="as"><default>['&lt;Control&gt;&lt;Alt&gt;&lt;Super&gt;Up']</default></key>
+    <key name="chamonitor-down" type="as"><default>['&lt;Control&gt;&lt;Alt&gt;&lt;Super&gt;Down']</default></key>
+  </schema>
+</schemalist>

@@ -1,0 +1,9 @@
+{
+  "uuid": "chamonitor@mustafa-salah-1.github.io",
+  "name": "Chamonitor",
+  "description": "Switch external monitor profiles from the top bar, by app or on a schedule.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.chamonitor",
+  "version": 1,
+  "url": "https://github.com/tahabarznji/Chamonitor"
+}
